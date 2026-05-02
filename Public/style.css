@@ -187,7 +187,6 @@ body {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-/* --- 5. Hero Image --- */
 /* --- Why Track Section --- */
 .section-why-track {
     max-width: 1200px;
@@ -199,7 +198,7 @@ body {
     align-items: center;
 }
 
-/* Sisi Kiri */
+/* Left side */
 .left-content {
     display: flex;
     flex-direction: column;
@@ -212,7 +211,6 @@ body {
     line-height: 1.2;
 }
 
-/* Alert Box dengan garis merah di samping */
 .alert-box {
     background-color: #fdf2f2;
     border-radius: 12px;
@@ -223,7 +221,7 @@ body {
 
 .alert-border {
     width: 6px;
-    background-color: #bb2828; /* Garis merah tegas sesuai gambar */
+    background-color: #bb2828; 
 }
 
 .alert-content {
@@ -256,7 +254,7 @@ body {
     line-height: 1.7;
 }
 
-/* Sisi Kanan (Grid Kartu) */
+/* Right side */
 .right-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -291,7 +289,6 @@ body {
     line-height: 1.5;
 }
 
-/* Variasi Warna Kartu */
 .card-light {
     background-color: #e8ebe9;
     color: var(--primary-color);
@@ -352,7 +349,7 @@ body {
     border: 1px solid #e0e0e0;
     border-radius: 24px;
     padding: 40px;
-    text-align: left; /* Teks rata kiri sesuai gambar 2 */
+    text-align: left; 
     display: flex;
     flex-direction: column;
     transition: var(--transition);
@@ -365,7 +362,7 @@ body {
 
 /* Icon Styling */
 .icon-wrapper {
-    background-color: #c8e6c9; /* Hijau muda seperti di gambar */
+    background-color: #c8e6c9; 
     width: 60px;
     height: 60px;
     border-radius: 12px;
@@ -392,7 +389,7 @@ body {
     color: var(--text-muted);
     line-height: 1.6;
     margin-bottom: 24px;
-    flex-grow: 1; /* Memastikan tag selalu di bawah */
+    flex-grow: 1; 
 }
 
 /* Tags Styling */
