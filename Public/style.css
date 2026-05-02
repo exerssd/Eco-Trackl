@@ -408,3 +408,217 @@ body {
     font-weight: 600;
     letter-spacing: 0.5px;
 }
+
+/* --- 7. Impact Section --- */
+.impact {
+    background-color: var(--light-bg);
+    padding: 80px 20px;
+}
+
+.impact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.impact-title {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+    align-items: start;
+}
+
+/* Feedback Box */
+.feedback-box {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 24px;
+    padding: 40px;
+}
+
+.feedback-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.feedback-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.progress-section {
+    margin-top: 30px;
+}
+
+.progress-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    opacity: 0.8;
+}
+
+.progress-bar {
+    background-color: rgba(255, 255, 255, 0.2);
+    height: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.progress-fill {
+    background-color: var(--white);
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.progress-percentage {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* Right Column */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Smart Tip */
+.smart-tip {
+    background-color: #fce4ec;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.tip-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.tip-content {
+    flex: 1;
+}
+
+.tip-title {
+    font-size: 1.1rem;
+    color: #d81b60;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.tip-text {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 150px;
+    transition: var(--transition);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-1 {
+    background-color: #e8f5e9;
+    color: var(--primary-color);
+}
+
+.stat-2 {
+    background-color: #90ee90;
+    color: #1a5336;
+}
+
+.stat-3 {
+    background-color: #d3d3d3;
+    color: #555;
+}
+
+.stat-4 {
+    background-color: #a5d6a7;
+    color: #1a5336;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+/* Local Insights */
+.local-insights {
+    background: linear-gradient(135deg, #a8d5ba 0%, #7ec8a3 100%);
+    border-radius: 24px;
+    padding: 40px;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+}
+
+.local-insights::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.insights-content {
+    position: relative;
+    z-index: 1;
+}
+
+.insights-title {
+    font-size: 1.5rem;
+    color: var(--white);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.insights-desc {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.5;
+}
