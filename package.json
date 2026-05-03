@@ -1,16 +1,20 @@
 {
   "name": "eco-track",
   "version": "1.0.0",
-  "description": "",
+  "description": "Carbon emissions calculator",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
-  "keywords": [],
+  "keywords": ["eco", "carbon"],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.14"
   }
 }
